@@ -1,7 +1,7 @@
 /**
- * AndroidFrame — Android设备边框（参考Pixel 8系列）
+ * AndroidFrame — Android設備邊框（參考Pixel 8系列）
  *
- * 含：punch-hole相机 + 状态栏 + 导航栏 + 圆角
+ * 含：punch-hole相機 + 狀態欄 + 導航欄 + 圓角
  *
  * 用法：
  *   <AndroidFrame time="9:41" battery={85}>

@@ -1,5 +1,5 @@
 /**
- * MacosWindow — macOS应用窗口边框（含traffic lights）
+ * MacosWindow — macOS應用窗口邊框（含traffic lights）
  *
  * 用法：
  *   <MacosWindow title="Finder">

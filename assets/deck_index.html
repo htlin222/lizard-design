@@ -6,38 +6,38 @@
 <!--
   deck_index.html — 多文件 slide deck 的拼接器
 
-  配合「每页一个独立 HTML」架构使用。与单文件 deck_stage.js 对比：
-  · 每页独立作用域（CSS/JS 都隔离），一页出 bug 不影响其他页
-  · 单页可直接在浏览器打开验证，不依赖 JS goTo()
-  · 多 agent 可并行做不同页，merge 时零冲突
-  · 适合 ≥15 页的讲座/课件/长 deck
+  配合「每頁一個獨立 HTML」架構使用。與單文件 deck_stage.js 對比：
+  · 每頁獨立作用域（CSS/JS 都隔離），一頁出 bug 不影響其他頁
+  · 單頁可直接在瀏覽器打開驗證，不依賴 JS goTo()
+  · 多 agent 可並行做不同頁，merge 時零衝突
+  · 適合 ≥15 頁的講座/課件/長 deck
 
   用法：
-    1. 把本文件复制到 deck 根目录，重命名 index.html
-    2. 在同目录建 slides/ 子目录，放每一页独立 HTML
-    3. 编辑下方 MANIFEST 数组，按顺序列出文件名和人类可读标签
-    4. 每张 slide HTML 建议尺寸 1920×1080，自带背景/字体；不要依赖外层 CSS
+    1. 把本文件複製到 deck 根目錄，重命名 index.html
+    2. 在同目錄建 slides/ 子目錄，放每一頁獨立 HTML
+    3. 編輯下方 MANIFEST 數組，按順序列出文件名和人類可讀標籤
+    4. 每張 slide HTML 建議尺寸 1920×1080，自帶背景/字體；不要依賴外層 CSS
 
-  共享资源（如果需要）：
-    · shared/tokens.css  — 跨页 CSS 变量（色板/字号）
-    · shared/chrome.html — 页眉页脚可复用片段
-    · 每页 HTML 自己 <link> 进去即可
+  共享資源（如果需要）：
+    · shared/tokens.css  — 跨頁 CSS 變量（色板/字號）
+    · shared/chrome.html — 頁眉頁腳可複用片段
+    · 每頁 HTML 自己 <link> 進去即可
 
-  键盘：← / → / Space / PgUp / PgDown / Home / End / 1-9 跳页 / P 打印
+  鍵盤：← / → / Space / PgUp / PgDown / Home / End / 1-9 跳頁 / P 打印
 -->
 
 <!-- ═══════════════════════════════════════════════════════ -->
-<!-- EDIT THIS — deck 所有页按顺序列出                        -->
+<!-- EDIT THIS — deck 所有頁按順序列出                        -->
 <!-- ═══════════════════════════════════════════════════════ -->
 <script>
   window.DECK_MANIFEST = [
     { file: "slides/01-cover.html",       label: "Cover" },
     { file: "slides/02-quote.html",       label: "Opening Quote" },
     { file: "slides/03-intro.html",       label: "Self-intro" },
-    // 继续往下加。file 是相对本文件的路径，label 用于计数器
+    // 繼續往下加。file 是相對本文件的路徑，label 用於計數器
   ];
 
-  // 固定 canvas 尺寸。每页 HTML 都应该按这个尺寸设计。
+  // 固定 canvas 尺寸。每頁 HTML 都應該按這個尺寸設計。
   window.DECK_WIDTH = 1920;
   window.DECK_HEIGHT = 1080;
 </script>
